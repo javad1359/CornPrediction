@@ -8,4 +8,4 @@ The data is licensed under a [Creative Commons Attribution 4.0 International Lic
 
 ## Data Availability
 
-The data supporting the results of this study are available at [GitHub Repository Link].
+The data supporting the results of this study are available at [(https://github.com/javad1359/CornPrediction.git)].
